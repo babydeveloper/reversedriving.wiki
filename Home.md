@@ -5,6 +5,12 @@
  2. angle : 
  3. speed : 
  4. toStart : 
+ 5. dist_track : 
+ 6. dist_cars : 
+ 7. track_width : 
+ 8. track_dist_straigth : 
+ 9. track_curve_type : 
+ 10. track_angles : 
 
 ####2. 명령
  1. steerCmd : 차 각도와 차량 및 차선 중앙선의 위치 등을 이용해 구하는 **차가 움직일 각도**.
