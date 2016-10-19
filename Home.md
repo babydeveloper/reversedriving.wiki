@@ -21,12 +21,9 @@
 ####2. 명령
  1. steerCmd : 차 각도와 차량 및 차선 중앙선의 위치 등을 이용해 구하는 **차가 움직일 각도**.
               차선의 중심과 차량 위치간 차이를 최소로 하도록 목표하는 경우 아래와 같이 구할 수 있음.
-
-
 ```
 steerCmd = C * (angle - dist_center / road_width)
 ```
-
  2. accelCmd : 
- 3. brakeCmd : 
+ 3. brackCmd : 
  4. forwardCmd : 
